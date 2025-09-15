@@ -1,0 +1,3 @@
+[2025-09-15T04:58:20.350171Z] [http://httpbin.org/status/404]: HTTPError 404 NOT FOUND
+[2025-09-15T04:58:23.422588Z] [http://httpbin.org/status/500]: HTTPError 500 INTERNAL SERVER ERROR
+[2025-09-15T04:58:24.202305Z] [http://invalid.url.that.does.not.exist.com]: URLError [Errno -2] Name or service not known

@@ -1,0 +1,13 @@
+[2025-09-15T05:19:23.187491Z] Starting ArXiv query: ti:transformer
+[2025-09-15T05:19:23.836085Z] Fetched 10 results from ArXiv API
+[2025-09-15T05:19:23.837866Z] Processing paper: 2103.00112v3
+[2025-09-15T05:19:23.839275Z] Processing paper: 2307.01189v2
+[2025-09-15T05:19:23.840863Z] Processing paper: 9801033v2
+[2025-09-15T05:19:23.842138Z] Processing paper: 0409265v1
+[2025-09-15T05:19:23.843468Z] Processing paper: 1011.3947v2
+[2025-09-15T05:19:23.845220Z] Processing paper: 1103.0156v5
+[2025-09-15T05:19:23.846566Z] Processing paper: 1406.6512v1
+[2025-09-15T05:19:23.847783Z] Processing paper: 1510.05025v1
+[2025-09-15T05:19:23.849230Z] Processing paper: 1512.00795v2
+[2025-09-15T05:19:23.850334Z] Processing paper: 1608.03898v1
+[2025-09-15T05:19:23.855171Z] Completed processing: 10 papers in 0.67 seconds

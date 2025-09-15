@@ -1,0 +1,732 @@
+{
+  "processing_timestamp": "2025-09-15T05:16:18.112294+00:00",
+  "documents_processed": 3,
+  "total_words": 1819,
+  "unique_words": 897,
+  "top_100_words": [
+    {
+      "word": "the",
+      "count": 61,
+      "frequency": 0.033535
+    },
+    {
+      "word": "of",
+      "count": 43,
+      "frequency": 0.023639
+    },
+    {
+      "word": "and",
+      "count": 38,
+      "frequency": 0.020891
+    },
+    {
+      "word": "a",
+      "count": 32,
+      "frequency": 0.017592
+    },
+    {
+      "word": "to",
+      "count": 29,
+      "frequency": 0.015943
+    },
+    {
+      "word": "wikipedia",
+      "count": 21,
+      "frequency": 0.011545
+    },
+    {
+      "word": "this",
+      "count": 19,
+      "frequency": 0.010445
+    },
+    {
+      "word": "in",
+      "count": 19,
+      "frequency": 0.010445
+    },
+    {
+      "word": "free",
+      "count": 18,
+      "frequency": 0.009896
+    },
+    {
+      "word": "you",
+      "count": 17,
+      "frequency": 0.009346
+    },
+    {
+      "word": "000",
+      "count": 15,
+      "frequency": 0.008246
+    },
+    {
+      "word": "2",
+      "count": 15,
+      "frequency": 0.008246
+    },
+    {
+      "word": "for",
+      "count": 14,
+      "frequency": 0.007697
+    },
+    {
+      "word": "his",
+      "count": 14,
+      "frequency": 0.007697
+    },
+    {
+      "word": "is",
+      "count": 12,
+      "frequency": 0.006597
+    },
+    {
+      "word": "we",
+      "count": 12,
+      "frequency": 0.006597
+    },
+    {
+      "word": "an",
+      "count": 12,
+      "frequency": 0.006597
+    },
+    {
+      "word": "that",
+      "count": 11,
+      "frequency": 0.006047
+    },
+    {
+      "word": "by",
+      "count": 11,
+      "frequency": 0.006047
+    },
+    {
+      "word": "l",
+      "count": 10,
+      "frequency": 0.005498
+    },
+    {
+      "word": "if",
+      "count": 10,
+      "frequency": 0.005498
+    },
+    {
+      "word": "1",
+      "count": 9,
+      "frequency": 0.004948
+    },
+    {
+      "word": "now",
+      "count": 9,
+      "frequency": 0.004948
+    },
+    {
+      "word": "were",
+      "count": 9,
+      "frequency": 0.004948
+    },
+    {
+      "word": "readers",
+      "count": 9,
+      "frequency": 0.004948
+    },
+    {
+      "word": "so",
+      "count": 9,
+      "frequency": 0.004948
+    },
+    {
+      "word": "articles",
+      "count": 8,
+      "frequency": 0.004398
+    },
+    {
+      "word": "n",
+      "count": 8,
+      "frequency": 0.004398
+    },
+    {
+      "word": "donate",
+      "count": 8,
+      "frequency": 0.004398
+    },
+    {
+      "word": "internet",
+      "count": 8,
+      "frequency": 0.004398
+    },
+    {
+      "word": "not",
+      "count": 8,
+      "frequency": 0.004398
+    },
+    {
+      "word": "had",
+      "count": 8,
+      "frequency": 0.004398
+    },
+    {
+      "word": "or",
+      "count": 7,
+      "frequency": 0.003848
+    },
+    {
+      "word": "s",
+      "count": 7,
+      "frequency": 0.003848
+    },
+    {
+      "word": "e",
+      "count": 7,
+      "frequency": 0.003848
+    },
+    {
+      "word": "ng",
+      "count": 7,
+      "frequency": 0.003848
+    },
+    {
+      "word": "promised",
+      "count": 7,
+      "frequency": 0.003848
+    },
+    {
+      "word": "please",
+      "count": 7,
+      "frequency": 0.003848
+    },
+    {
+      "word": "75",
+      "count": 7,
+      "frequency": 0.003848
+    },
+    {
+      "word": "knowledge",
+      "count": 7,
+      "frequency": 0.003848
+    },
+    {
+      "word": "all",
+      "count": 7,
+      "frequency": 0.003848
+    },
+    {
+      "word": "with",
+      "count": 7,
+      "frequency": 0.003848
+    },
+    {
+      "word": "bahasa",
+      "count": 6,
+      "frequency": 0.003299
+    },
+    {
+      "word": "it",
+      "count": 6,
+      "frequency": 0.003299
+    },
+    {
+      "word": "who",
+      "count": 6,
+      "frequency": 0.003299
+    },
+    {
+      "word": "after",
+      "count": 6,
+      "frequency": 0.003299
+    },
+    {
+      "word": "still",
+      "count": 6,
+      "frequency": 0.003299
+    },
+    {
+      "word": "today",
+      "count": 6,
+      "frequency": 0.003299
+    },
+    {
+      "word": "but",
+      "count": 6,
+      "frequency": 0.003299
+    },
+    {
+      "word": "old",
+      "count": 6,
+      "frequency": 0.003299
+    },
+    {
+      "word": "he",
+      "count": 6,
+      "frequency": 0.003299
+    },
+    {
+      "word": "was",
+      "count": 6,
+      "frequency": 0.003299
+    },
+    {
+      "word": "english",
+      "count": 5,
+      "frequency": 0.002749
+    },
+    {
+      "word": "t",
+      "count": 5,
+      "frequency": 0.002749
+    },
+    {
+      "word": "it's",
+      "count": 5,
+      "frequency": 0.002749
+    },
+    {
+      "word": "at",
+      "count": 5,
+      "frequency": 0.002749
+    },
+    {
+      "word": "join",
+      "count": 5,
+      "frequency": 0.002749
+    },
+    {
+      "word": "give",
+      "count": 5,
+      "frequency": 0.002749
+    },
+    {
+      "word": "nearly",
+      "count": 5,
+      "frequency": 0.002749
+    },
+    {
+      "word": "years",
+      "count": 5,
+      "frequency": 0.002749
+    },
+    {
+      "word": "most",
+      "count": 5,
+      "frequency": 0.002749
+    },
+    {
+      "word": "one",
+      "count": 5,
+      "frequency": 0.002749
+    },
+    {
+      "word": "domain",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "m",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "g",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "u",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "sloven",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "ina",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "read",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "your",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "basa",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "k",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "don't",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "you've",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "25",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "support",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "them",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "our",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "reading",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "be",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "blacksmith",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "no",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "came",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "her",
+      "count": 4,
+      "frequency": 0.002199
+    },
+    {
+      "word": "use",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "deutsch",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "fran",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "ais",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "espa",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "ol",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "italiano",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "polski",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "portugu",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "b",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "norsk",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "100",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "i",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "other",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "important",
+      "count": 3,
+      "frequency": 0.001649
+    },
+    {
+      "word": "united",
+      "count": 3,
+      "frequency": 0.001649
+    }
+  ],
+  "document_similarity": [
+    {
+      "doc1": "page_1.json",
+      "doc2": "page_2.json",
+      "similarity": 0.01855
+    },
+    {
+      "doc1": "page_1.json",
+      "doc2": "page_3.json",
+      "similarity": 0.01108
+    },
+    {
+      "doc1": "page_2.json",
+      "doc2": "page_3.json",
+      "similarity": 0.045096
+    }
+  ],
+  "top_bigrams": [
+    {
+      "bigram": "the internet",
+      "count": 7
+    },
+    {
+      "bigram": "internet we",
+      "count": 7
+    },
+    {
+      "bigram": "we were",
+      "count": 7
+    },
+    {
+      "bigram": "were promised",
+      "count": 7
+    },
+    {
+      "bigram": "2 75",
+      "count": 7
+    },
+    {
+      "bigram": "wikipedia is",
+      "count": 7
+    },
+    {
+      "bigram": "000 articles",
+      "count": 6
+    },
+    {
+      "bigram": "of the",
+      "count": 6
+    },
+    {
+      "bigram": "join the",
+      "count": 5
+    },
+    {
+      "bigram": "the 2",
+      "count": 5
+    },
+    {
+      "bigram": "2 of",
+      "count": 5
+    },
+    {
+      "bigram": "of readers",
+      "count": 5
+    },
+    {
+      "bigram": "readers who",
+      "count": 5
+    },
+    {
+      "bigram": "of his",
+      "count": 5
+    },
+    {
+      "bigram": "sloven ina",
+      "count": 4
+    },
+    {
+      "bigram": "promised an",
+      "count": 4
+    },
+    {
+      "bigram": "in the",
+      "count": 4
+    },
+    {
+      "bigram": "after nearly",
+      "count": 4
+    },
+    {
+      "bigram": "nearly 25",
+      "count": 4
+    },
+    {
+      "bigram": "25 years",
+      "count": 4
+    },
+    {
+      "bigram": "years wikipedia",
+      "count": 4
+    },
+    {
+      "bigram": "is still",
+      "count": 4
+    },
+    {
+      "bigram": "still the",
+      "count": 4
+    },
+    {
+      "bigram": "free and",
+      "count": 4
+    },
+    {
+      "bigram": "fran ais",
+      "count": 3
+    },
+    {
+      "bigram": "espa ol",
+      "count": 3
+    },
+    {
+      "bigram": "portugu s",
+      "count": 3
+    },
+    {
+      "bigram": "donate now",
+      "count": 3
+    },
+    {
+      "bigram": "the united",
+      "count": 3
+    },
+    {
+      "bigram": "united states",
+      "count": 3
+    },
+    {
+      "bigram": "so please",
+      "count": 3
+    },
+    {
+      "bigram": "don't skip",
+      "count": 3
+    },
+    {
+      "bigram": "skip this",
+      "count": 3
+    },
+    {
+      "bigram": "75 of",
+      "count": 3
+    },
+    {
+      "bigram": "of knowledge",
+      "count": 3
+    },
+    {
+      "bigram": "who give",
+      "count": 3
+    },
+    {
+      "bigram": "an oasis",
+      "count": 3
+    },
+    {
+      "bigram": "oasis of",
+      "count": 3
+    },
+    {
+      "bigram": "of free",
+      "count": 3
+    },
+    {
+      "bigram": "and collaborative",
+      "count": 3
+    },
+    {
+      "bigram": "collaborative knowledge",
+      "count": 3
+    },
+    {
+      "bigram": "we ask",
+      "count": 3
+    },
+    {
+      "bigram": "ask you",
+      "count": 3
+    },
+    {
+      "bigram": "host of",
+      "count": 3
+    },
+    {
+      "bigram": "of wikipedia",
+      "count": 3
+    },
+    {
+      "bigram": "wikipedia and",
+      "count": 3
+    },
+    {
+      "bigram": "and its",
+      "count": 3
+    },
+    {
+      "bigram": "its sister",
+      "count": 3
+    },
+    {
+      "bigram": "sister sites",
+      "count": 3
+    },
+    {
+      "bigram": "the wikimedia",
+      "count": 3
+    }
+  ],
+  "readability": {
+    "avg_sentence_length": 23.025316,
+    "avg_word_length": 4.816932,
+    "complexity_score": 110.911392
+  }
+}
